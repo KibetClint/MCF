@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -8,10 +9,10 @@ import About from "./pages/About";
 import Framework from "./pages/Framework";
 import Programs from "./pages/Programs";
 import Resources from "./pages/Resources";
+import Donations from "./pages/Donations";
 import ParentBrief from "./pages/ParentBrief";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 const queryClient = new QueryClient();
 
@@ -27,6 +28,7 @@ const App = () => (
             <Route path="/about" element={<About />} />
             <Route path="/framework" element={<Framework />} />
             <Route path="/programs" element={<Programs />} />
+            <Route path="/donations" element={<Donations />} />
             <Route path="/resources" element={<Resources />} />
             <Route path="/contact" element={<Contact />} />
           </Route>
