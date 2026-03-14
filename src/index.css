@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 56% 98%;
+    --foreground: 0 0% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 210 72% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 109 43% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 216 40% 94%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 253 37% 63%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 216 30% 90%;
+    --input: 216 30% 90%;
+    --ring: 210 72% 59%;
+
+    --radius: 0.5rem;
+
+    --sage: 109 43% 55%;
+    --sage-light: 109 40% 95%;
+    --navy: 210 72% 59%;
+    --navy-light: 210 60% 68%;
+    --charcoal: 0 0% 30%;
+    --cream: 216 56% 98%;
+    --cream-dark: 216 40% 94%;
+    --warm-white: 0 0% 100%;
+    --lavender: 253 37% 63%;
+    --lavender-light: 253 35% 94%;
+
+    --font-heading: 'DM Serif Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 210 72% 59%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 253 30% 95%;
+    --sidebar-accent-foreground: 253 37% 63%;
+    --sidebar-border: 216 30% 91%;
+    --sidebar-ring: 210 72% 59%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
